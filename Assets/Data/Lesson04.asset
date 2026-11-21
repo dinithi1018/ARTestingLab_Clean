@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3ac026a95e25c94a8b8640eb14bb3a2, type: 3}
+  m_Name: Lesson04
+  m_EditorClassIdentifier: Assembly-CSharp::LessonData
+  title: ' Lesson 4: Integration testing'
+  linkedModule: Software Engineering
+  codeLines:
+  - // Cart module
+  - int total = cart.TotalInCents();
+  - int off = discount.Calculate(total);
+  - '// Discount expects dollars '
+  steps:
+  - description: 'Two modules, Cart and Discount. Each passes its
+
+      own unit tests.
+
+'
+    codeLine: 0
+    narration: {fileID: 0}
+    show: []
+    hide: []
+  - description: 'They are connected by an interface, shown as a
+
+      cable.
+
+'
+    codeLine: 2
+    narration: {fileID: 0}
+    show:
+    - Cable
+    hide: []
+  - description: 'Cart sends 10000. That means 100 dollars, but in
+
+      cents.
+
+'
+    codeLine: 1
+    narration: {fileID: 0}
+    show:
+    - Packet
+    hide: []
+  - description: 'Discount expects dollars, so it reads 10000 dollars
+
+      and returns a wrong result.
+
+'
+    codeLine: 3
+    narration: {fileID: 0}
+    show:
+    - Cross
+    hide: []
+  - description: 'Integration testing finds bugs that only appear
+
+      when modules work together.'
+    codeLine: -1
+    narration: {fileID: 0}
+    show: []
+    hide: []

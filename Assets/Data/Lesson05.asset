@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3ac026a95e25c94a8b8640eb14bb3a2, type: 3}
+  m_Name: Lesson05
+  m_EditorClassIdentifier: Assembly-CSharp::LessonData
+  title: 'Lesson 5: Bug hunt'
+  linkedModule: Software Engineering
+  codeLines:
+  - int CalculateDiscount(int total)
+  - '{'
+  - if (total > 100)
+  - return total / 10;
+  - return 0;
+  - '}'
+  steps:
+  - description: 'Bugsy the bug is hiding in this program. Can you
+
+      catch him?'
+    codeLine: -1
+    narration: {fileID: 0}
+    show: []
+    hide: []
+  - description: 'A test with input 100 expects 10 but gets 0. The
+
+      test fails.'
+    codeLine: 2
+    narration: {fileID: 0}
+    show:
+    - Cross
+    hide: []
+  - description: 'Press Bug hunt and answer the questions to catch
+
+      Bugsy'
+    codeLine: -1
+    narration: {fileID: 0}
+    show: []
+    hide: []
+  - description: 'The bug: > should be >=. The boundary value 100
+
+      revealed it.'
+    codeLine: 2
+    narration: {fileID: 0}
+    show: []
+    hide: []

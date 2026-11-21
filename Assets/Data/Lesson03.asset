@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3ac026a95e25c94a8b8640eb14bb3a2, type: 3}
+  m_Name: Lesson03
+  m_EditorClassIdentifier: Assembly-CSharp::LessonData
+  title: 'Lesson 3: Unit testing'
+  linkedModule: Software Engineering
+  codeLines:
+  - int CalculateDiscount(int total)
+  - '{'
+  - if (total >= 100)
+  - return total / 10;
+  - return 0;
+  - '}'
+  steps:
+  - description: 'A unit test checks one small unit alone. Here it is
+
+      CalculateDiscount.
+
+'
+    codeLine: 0
+    narration: {fileID: 0}
+    show: []
+    hide: []
+  - description: 'Arrange: choose the input, total = 100.'
+    codeLine: 0
+    narration: {fileID: 0}
+    show:
+    - Input
+    hide: []
+  - description: 'Act: the function runs and the check total >= 100 is
+
+      true.
+
+'
+    codeLine: 2
+    narration: {fileID: 0}
+    show: []
+    hide: []
+  - description: 'The function returns 10. '
+    codeLine: 3
+    narration: {fileID: 0}
+    show:
+    - Output
+    hide: []
+  - description: 'Assert: expected 10, actual 10. The test passes'
+    codeLine: -1
+    narration: {fileID: 0}
+    show:
+    - Tick
+    hide: []
