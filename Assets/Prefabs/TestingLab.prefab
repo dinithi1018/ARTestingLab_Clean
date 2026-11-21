@@ -1955,6 +1955,7 @@ GameObject:
   m_Component:
   - component: {fileID: 823165817409345114}
   - component: {fileID: 741651866377603953}
+  - component: {fileID: 8647565549845799107}
   m_Layer: 0
   m_Name: TestingLab
   m_TagString: Untagged
@@ -1997,6 +1998,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TouchGestures
   minScale: 0.3
   maxScale: 3
+--- !u!114 &8647565549845799107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2955814617672942881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f8e3b30f20aeef4fb6a3c50b34db670, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LessonRoot
+  lessonObjects:
+  - {fileID: 8613391425519548081}
+  - {fileID: 2421317636970080203}
+  - {fileID: 1992320106318622559}
+  - {fileID: 7185744471286593320}
+  - {fileID: 3660459983380627267}
+  lessons:
+  - {fileID: 11400000, guid: 4863b053acbc1114d83ab43029c925b6, type: 2}
+  - {fileID: 11400000, guid: b1cd315eb28d56644852a92545e0ab9f, type: 2}
+  - {fileID: 11400000, guid: 5bf33d087c586e84d91776bf0d694da6, type: 2}
+  - {fileID: 11400000, guid: 6e96543c19cfb144e8c068a6f31537ff, type: 2}
+  - {fileID: 11400000, guid: bedef97f60dfd87448dcd43cafaa88b2, type: 2}
 --- !u!1 &3504685476170008119
 GameObject:
   m_ObjectHideFlags: 0
@@ -2195,7 +2220,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &576492990667191874
 Transform:
   m_ObjectHideFlags: 0
