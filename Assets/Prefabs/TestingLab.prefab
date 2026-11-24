@@ -8915,6 +8915,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 58c5c67b52fb2cf4ab4e509f0162977e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7724560831583424410}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 58c5c67b52fb2cf4ab4e509f0162977e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1885935017571294728}
   m_SourcePrefab: {fileID: 100100000, guid: 58c5c67b52fb2cf4ab4e509f0162977e, type: 3}
 --- !u!4 &7472467667564590931 stripped
 Transform:
@@ -8983,6 +8986,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1885935017571294728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7852124271290035689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d113ef58ccfa8e41a8b7d2f8bb1816f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BugsyReactor
+  animator: {fileID: 7724560831583424410}
 --- !u!1001 &7059948144540819077
 PrefabInstance:
   m_ObjectHideFlags: 0
