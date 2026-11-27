@@ -17,6 +17,8 @@ PlayerPrefs.DeleteKey("preScore");
 PlayerPrefs.DeleteKey("preTotal");
 PlayerPrefs.DeleteKey("postScore");
 PlayerPrefs.DeleteKey("postTotal");
+PlayerPrefs.DeleteKey("practiceScore");
+PlayerPrefs.DeleteKey("practiceTotal");
 PlayerPrefs.Save();
 }
 }
