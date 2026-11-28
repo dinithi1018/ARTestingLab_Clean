@@ -17,9 +17,7 @@ MonoBehaviour:
   codeLines:
   - '// code hidden: black box  '
   steps:
-  - description: 'The program is a sealed black box. We cannot see
-
-      its code.
+  - description: 'The program is a sealed black box. We cannot see its code.
 
 '
     codeLine: -1
@@ -34,27 +32,19 @@ MonoBehaviour:
     show:
     - Card50
     hide: []
-  - description: 'Inputs in the same group behave the same. This
-
-      group is an equivalence class: totals below 100.
-
-'
+  - description: "Inputs in the same group behave the same. \nThis group is an equivalence class: totals below 100.\n"
     codeLine: -1
     narration: {fileID: 0}
     show:
     - Card99
     hide: []
-  - description: 'Bugs hide at the edges. Boundary values 99, 100
-
-      and 101 are the best tests.'
+  - description: Bugs hide at the edges. Boundary values 99, 100 and 101 are the best tests.
     codeLine: -1
     narration: {fileID: 0}
     show:
     - Card100
     hide: []
-  - description: 'Input 150 should give 15. Black-box tests come from
-
-      the requirements, not the code.'
+  - description: Input 150 should give 15. Black-box tests come from the requirements, not the code.
     codeLine: -1
     narration: {fileID: 0}
     show:

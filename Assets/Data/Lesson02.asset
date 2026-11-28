@@ -22,16 +22,12 @@ MonoBehaviour:
   - return 0;
   - '}'
   steps:
-  - description: 'Now the box is open. White-box testing uses
-
-      the code'
+  - description: Now the box is open. White-box testing uses the code
     codeLine: 0
     narration: {fileID: 0}
     show: []
     hide: []
-  - description: 'Statement coverage means every line must run
-
-      at least once.
+  - description: 'Statement coverage means every line must run at least once.
 
 '
     codeLine: 2
@@ -39,9 +35,7 @@ MonoBehaviour:
     show:
     - LampIf
     hide: []
-  - description: 'Test with total 150: the if is true, so the discount
-
-      line runs.'
+  - description: 'Test with total 150: the if is true, so the discount line runs.'
     codeLine: 3
     narration: {fileID: 0}
     show:

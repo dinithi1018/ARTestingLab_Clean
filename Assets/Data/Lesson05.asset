@@ -22,31 +22,23 @@ MonoBehaviour:
   - return 0;
   - '}'
   steps:
-  - description: 'Bugsy the bug is hiding in this program. Can you
-
-      catch him?'
+  - description: Bugsy the bug is hiding in this program. Can you catch him?
     codeLine: -1
     narration: {fileID: 0}
     show: []
     hide: []
-  - description: 'A test with input 100 expects 10 but gets 0. The
-
-      test fails.'
+  - description: A test with input 100 expects 10 but gets 0. The test fails.
     codeLine: 2
     narration: {fileID: 0}
     show:
     - Cross
     hide: []
-  - description: 'Press Bug hunt and answer the questions to catch
-
-      Bugsy'
+  - description: Press Bug hunt and answer the questions to catch Bugsy
     codeLine: -1
     narration: {fileID: 0}
     show: []
     hide: []
-  - description: 'The bug: > should be >=. The boundary value 100
-
-      revealed it.'
+  - description: "The bug: > should be >=. \nThe boundary value 100 revealed it."
     codeLine: 2
     narration: {fileID: 0}
     show: []

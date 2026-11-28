@@ -20,18 +20,14 @@ MonoBehaviour:
   - int off = discount.Calculate(total);
   - '// Discount expects dollars '
   steps:
-  - description: 'Two modules, Cart and Discount. Each passes its
-
-      own unit tests.
+  - description: 'Two modules, Cart and Discount. Each passes its own unit tests.
 
 '
     codeLine: 0
     narration: {fileID: 0}
     show: []
     hide: []
-  - description: 'They are connected by an interface, shown as a
-
-      cable.
+  - description: 'They are connected by an interface, shown as a cable.
 
 '
     codeLine: 2
@@ -39,9 +35,7 @@ MonoBehaviour:
     show:
     - Cable
     hide: []
-  - description: 'Cart sends 10000. That means 100 dollars, but in
-
-      cents.
+  - description: 'Cart sends 10000. That means 100 dollars, but in  cents.
 
 '
     codeLine: 1
@@ -49,9 +43,7 @@ MonoBehaviour:
     show:
     - Packet
     hide: []
-  - description: 'Discount expects dollars, so it reads 10000 dollars
-
-      and returns a wrong result.
+  - description: 'Discount expects dollars, so it reads 10000 dollars and returns a wrong result.
 
 '
     codeLine: 3
@@ -59,9 +51,7 @@ MonoBehaviour:
     show:
     - Cross
     hide: []
-  - description: 'Integration testing finds bugs that only appear
-
-      when modules work together.'
+  - description: Integration testing finds bugs that only appear when modules work together.
     codeLine: -1
     narration: {fileID: 0}
     show: []

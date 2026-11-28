@@ -22,26 +22,20 @@ MonoBehaviour:
   - return 0;
   - '}'
   steps:
-  - description: 'A unit test checks one small unit alone. Here it is
-
-      CalculateDiscount.
+  - description: 'A unit test checks one small unit alone. Here it is CalculateDiscount.
 
 '
     codeLine: 0
     narration: {fileID: 0}
     show: []
     hide: []
-  - description: 'Arrange: choose the input, total = 100.'
+  - description: "Arrange: \nchoose the input, total = =100."
     codeLine: 0
     narration: {fileID: 0}
     show:
     - Input
     hide: []
-  - description: 'Act: the function runs and the check total >= 100 is
-
-      true.
-
-'
+  - description: "Act:\n the function runs and the check total >= 100 is true.\n"
     codeLine: 2
     narration: {fileID: 0}
     show: []
@@ -52,7 +46,7 @@ MonoBehaviour:
     show:
     - Output
     hide: []
-  - description: 'Assert: expected 10, actual 10. The test passes'
+  - description: "Assert: expected 10, actual 10. \nThe test passes"
     codeLine: -1
     narration: {fileID: 0}
     show:
