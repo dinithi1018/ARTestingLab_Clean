@@ -37,3 +37,8 @@
 
 .DS_Store
 Thumbs.db
+[Bb]uilds/
+*.apk
+*.keystore
+*.jks
+.utmp/
