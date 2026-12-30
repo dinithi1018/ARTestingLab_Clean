@@ -1561,7 +1561,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7295536239406920932
 Transform:
   m_ObjectHideFlags: 0
@@ -5094,7 +5094,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1523190244566655939
 Transform:
   m_ObjectHideFlags: 0
@@ -5957,7 +5957,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: a0326f5b5b63d634fbc903c25b3160d3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6e02052d14031324ebf138189064d783, type: 2}
+      objectReference: {fileID: 2100000, guid: 1e4d3e0f772bb7f4baa5c9fc9e2e336d, type: 2}
     - target: {fileID: 919132149155446097, guid: a0326f5b5b63d634fbc903c25b3160d3, type: 3}
       propertyPath: m_Name
       value: Cover
